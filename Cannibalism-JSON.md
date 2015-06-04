@@ -84,7 +84,7 @@ If you want to read further about JSON formatting (I only explained what was req
 * http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example
 * https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html
 
-The dev knife will tell you when a JSON is misformatted, but you can also use these resources
+The dev knife will tell you when a JSON is misformatted, but you can also use these resources   
 Web page: http://jsonformatter.curiousconcept.com/   
 For Notepad++: http://sourceforge.net/projects/nppjsonviewer/   
    
