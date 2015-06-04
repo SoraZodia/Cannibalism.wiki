@@ -71,7 +71,7 @@ As with the comma, the last entry don't need a comma.
 The file can be saved as both a .txt or a .json, the parser will be able to read both format.
 
 ###JSON Options
-At startup Cannibalism will parse these objects to get the data it needs. They are required for every mobs that will be affected by the knifes. The game will crash if all the entries in the JSON file contains these objects.  
+At startup Cannibalism will parse these objects to get the data it needs. They are required for every mobs that will be affected by the knifes. The game will crash if all the entries in the JSON file don't contain these objects \- the missing object will cause the parser to become confused.  
 
 * **"entityID"**: This is the _unlocalized name_ of the mob you wish to target, at times the mob in question will have a Minecraft name that's different from what you'll refer them as. Example being the Zombie Pigman, its unlocalized name is "PigZombie" rather then "Zombie Pigman". Right clicking on the entity with the dev knife will reveal its Minecraft name on the chat. Adding a star (\*) next to the name (PigZombie\*) will cause the parser to treat this as a _wildcard entity_, all entities that extends from the wildcard entity will share the its JSON values. Ex: Zombie Pigman extends from Zombie, if I set Zombie as a wildcard entity with drops being steak and damage being 5-7 hearts then the Zombie Pigman will also drop steak when it gets cut and receive 5-7 hearts of damage.  
 * **"modID"**: This is the ID of the mod which the entity belongs to. The ID will not always be the name of the mod in question (I'm looking at you Way O_O). Righting clicking on the entity with the dev knife will reveal the modID in question.
