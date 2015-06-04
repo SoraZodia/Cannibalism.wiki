@@ -8,7 +8,7 @@ Open up a .txt file and write in two square brackets. These are the beginning an
 ]
 ```
 
-Next you will want add a entry, this is done so like this (note that all these fields are required, failing to add them will result in a crash with a NullPointerException)
+Next you will want add a entry, this is done so like this (note that all these fields are required, failing to add them will result in a crash due to a NullPointerException)
 ```
 [
 {
