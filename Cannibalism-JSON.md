@@ -80,6 +80,41 @@ Unfortunately, the dev knife won't be able to tell you a item's unlocalized name
 * **"minDamage"**: The lowest amount of hearts that should be taken away from the entity.
 * **"maxDamage"**: The highest amount of hearts that should be taken away from the entity.
 
+###Overwriting Default Entity Mappings
+As of v1.3.0 and v2.3.0, the default JSON will no longer be generated at startup and an "overwrite" file (.txt/.json format, case-sensitive) is required to change or removed entries from the default entity mappings.
+
+Changing the values for a entity is relatively easy, creating a new JSON entry in the overwrite with the new values is all that is needed.
+
+Something like this will change the drops of Sheeps from mutton and wool to diamond:
+```
+{
+     "entityID":"Sheep",
+     "modID":"minecraft",
+     "drops":"minecraft:diamond",
+     "minDamage":"2.5",
+     "maxDamage":"3.0"
+}
+```
+
+Not including an entity will cause it to be removed from the default entity mappings.
+
+Something like this will cause everything but the entry for Villagers to be removed - resulting in the knife only being able to slice flesh from Villagers, and nothing else:
+```
+[
+   {
+     "entityID":"Villager*",
+     "modID":"minecraft",
+     "drops":"cannibalism:villagerFlesh",
+     "minDamage":"5.0",
+     "maxDamage":"6.0"
+   }
+]
+```
+
+To ease the process of removing and changing the default mappings, a [[sample JSON|Sample-Json]] is provided that contains all the current entities mappings.
+
+**_Something important to note_**: This will not effect the entries added by the JSONs in the cannibalism folder. The overwrite is only meant for entries automatically added by the mod.
+
 ###Links
 If you want to read further about JSON formatting (I only explained what was required to have the config running) or extension (The wildcard is based off of Java inheritance) then check these links below
 * http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example
