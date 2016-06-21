@@ -1,3 +1,4 @@
+These are the current default entity mappings that the knife uses, in JSON form.
 ````
 [
   {
