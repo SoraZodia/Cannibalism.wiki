@@ -1,6 +1,6 @@
 As of v1.1.0, Cannibalism now allows users to add or edit the drops and damage brought upon the usage of its knifes via JSON files. The files are placed in the cannibalism folder found inside Minecraft's config folder. Using the development item called item.knifeOfTesting.name aka dev knife is recommend as it will help creating those JSONs. This knife is found as a creative-only item in the mod's creative tab. Shift-Right clicking in the air with the knife will clear and reload the data parsed from the JSONs, if an JSON is written incorrectly then it will tell you about it in chat and load the default values.
 
-###Creating the JSON
+### Creating the JSON
 If you're familiar with JSON then you can skip ahead to JSON Options.
 Open up a .txt file and write in two square brackets. These are the beginning and end of your JSON's body
 ```
@@ -70,7 +70,7 @@ As with the comma, the last entry don't need a comma.
 
 The file can be saved as both a .txt or a .json, the parser will be able to read both format.
 
-###JSON Options
+### JSON Options
 At startup Cannibalism will parse these objects to get the data it needs. They are required for every mobs that will be affected by the knifes. The game will crash if all the entries in the JSON file don't contain these objects \- the missing object will cause the parser to become confused.  
 
 * **"entityID"**: This is the _unlocalized name_ of the mob you wish to target, at times the mob in question will have a Minecraft name that's different from what you'll refer them as. Example being the Zombie Pigman, its unlocalized name is "PigZombie" rather then "Zombie Pigman". Right clicking on the entity with the dev knife will reveal its Minecraft name on the chat. Adding a star (\*) next to the name (PigZombie\*) will cause the parser to treat this as a _wildcard entity_, all entities that extends from the wildcard entity will share the its JSON values. Ex: Zombie Pigman extends from Zombie, if I set Zombie as a wildcard entity with drops being steak and damage being 5-7 hearts then the Zombie Pigman will also drop steak when it gets cut and receive 5-7 hearts of damage.  
@@ -80,7 +80,7 @@ Unfortunately, the dev knife won't be able to tell you a item's unlocalized name
 * **"minDamage"**: The lowest amount of hearts that should be taken away from the entity.
 * **"maxDamage"**: The highest amount of hearts that should be taken away from the entity.
 
-###Overwriting Default Entity Mappings
+### Overwriting Default Entity Mappings
 As of v1.3.0 and v2.3.0, the default JSON will no longer be generated at startup and an "overwrite" file (.txt/.json format, case-sensitive) is required to change or removed entries from the default entity mappings.
 
 Changing the values for a entity is relatively easy, creating a new JSON entry in the overwrite with the new values is all that is needed.
@@ -115,7 +115,7 @@ To ease the process of removing and changing the default mappings, a [[sample JS
 
 **_Something important to note_**: This will not effect the entries added by the JSONs in the cannibalism folder. The overwrite is only meant for entries automatically added by the mod.
 
-###Links
+### Links
 If you want to read further about JSON formatting (I only explained what was required to have the config running) or extension (The wildcard is based off of Java inheritance) then check these links below
 * http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example
 * https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html
