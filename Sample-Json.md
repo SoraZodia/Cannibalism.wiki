@@ -2,6 +2,12 @@ These are the current default entity mappings that the knife uses, in JSON form.
 ````
 [
   {
+     "entityID":"player",
+     "modID":"minecraft",
+     "minDamage":"5.0",
+     "maxDamage":"5.5"
+  },
+  {
      "entityID":"Cow*",
      "modID":"minecraft",
      "drops":"minecraft:leather,minecraft:beef",
